@@ -70,8 +70,8 @@ Reported issues include:
 
 # 📊Test Metrics
 
-- **Total Test Cases Executed:** 48
-- **Passed:** 40
+- **Total Test Cases Executed:** 34
+- **Passed:** 26
 - **Failed:** 8
 - **Bugs Reported:** 8
 - **Critical Issues:** Invalid input handling, status code mismatches
